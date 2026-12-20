@@ -1,4 +1,4 @@
-# CriptoFlix
+# Kasa 360
 
 O site publicado em https://criptoflix.com.br está em [`site/`](site/).
 
