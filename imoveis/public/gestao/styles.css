@@ -1083,3 +1083,16 @@ td {
     width: 100%;
   }
 }
+
+.finance-nav { border: 1px solid rgba(255,255,255,.16); border-radius: 12px; padding: 4px; }
+.finance-nav summary { cursor: pointer; padding: 12px; font-weight: 600; }
+.finance-nav .nav-item { width: 100%; padding-left: 24px; }
+
+.finance-chart-scroll { overflow-x: auto; }
+.finance-year-chart { grid-template-columns: repeat(12, minmax(42px, 1fr)); min-width: 660px; }
+.finance-chart-scroll + details { margin-top: 16px; }
+.finance-chart-scroll + details summary { cursor: pointer; font-weight: 600; margin-bottom: 12px; }
+
+.report-property-details { margin: 0; }
+.report-property-details dt { font-weight: 700; margin-top: 16px; }
+.report-property-details dd { margin: 4px 0 0; overflow-wrap: anywhere; white-space: pre-wrap; }

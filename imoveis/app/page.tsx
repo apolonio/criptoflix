@@ -14,15 +14,28 @@ function AccessScreen({
 }) {
   return (
     <main className="access-screen">
-      <section className="access-panel">
-        <div className="access-brand">
-          <span>GC</span>
-          <strong>gestãocasa</strong>
+      <section className="access-story" aria-label="Kasa 360">
+        <div className="access-brand"><span>K</span><strong>Kasa 360<small>GESTÃO PATRIMONIAL</small></strong></div>
+        <div className="access-story-content">
+          <p className="access-kicker">CLAREZA PARA CUIDAR DO SEU PATRIMÔNIO</p>
+          <h2>Seu patrimônio.<br />Uma visão completa.</h2>
+          <p>Acompanhe seus imóveis, investimentos e criptomoedas em um só lugar.</p>
+          <div className="access-features"><span>Imóveis</span><span>Investimentos</span><span>Criptomoedas</span></div>
         </div>
-        <p className="access-kicker">PATRIMÔNIO &amp; FAMÍLIA</p>
-        <h1>{title}</h1>
-        <p>{message}</p>
-        {action}
+        <svg className="access-buildings" viewBox="0 0 600 160" fill="none" aria-hidden="true">
+          <path d="M0 150H600M35 150V75L110 25L185 75V150M75 150V90H145V150M230 150V15H365V150M260 45H280M315 45H335M260 75H280M315 75H335M260 105H280M315 105H335M420 150V65L490 20L560 65V150M455 150V85H525V150" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+        <p className="access-story-footer">Informação organizada. Decisões com mais clareza.</p>
+      </section>
+      <section className="access-entry">
+        <div className="access-panel">
+          <span className="access-badge">ACESSO DA EQUIPE</span>
+          <h1>{title}</h1>
+          <p className="access-message">{message}</p>
+          {action}
+          <div className="access-help"><strong>Acesso para usuários autorizados</strong><p>Use a conta vinculada ao seu cadastro. Se precisar de acesso, entre em contato com o administrador.</p></div>
+        </div>
+        <footer className="access-entry-footer">Kasa 360 · Gestão de imóveis e patrimônio</footer>
       </section>
     </main>
   );
@@ -33,8 +46,8 @@ export default async function Home() {
   if (!identity) {
     return (
       <AccessScreen
-        title="Seu patrimônio, em um só lugar"
-        message="Entre com sua conta para consultar imóveis, documentos e movimentações da família."
+        title="Bem-vindo ao Kasa 360"
+        message="Entre com sua conta autorizada para consultar seu patrimônio e acompanhar as movimentações."
         action={
           <a className="access-button" href={chatGPTSignInPath("/")} target="_top">
             Entrar com ChatGPT
@@ -56,7 +69,7 @@ export default async function Home() {
 
   return (
     <main className="app-frame-shell">
-      <iframe title="Gestão Casa" src="/gestao/index.html" className="app-frame" />
+      <iframe title="Kasa 360" src="/gestao/index.html?v=finance-37" className="app-frame" />
     </main>
   );
 }
