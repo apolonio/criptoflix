@@ -1,12 +1,3 @@
-# ChatGPT project context
+# Kasa 360
 
-This directory is a local mirror of the ChatGPT project “Gestao_Casa”.
-
-- Treat every file under `sources/` as read-only reference material.
-- Do not edit, rename, move, or delete synced project files.
-- These files may be replaced the next time a task is created from this ChatGPT project.
-
-
-## Project instructions
-
-This project has no custom instructions.
+Use dados fictícios nos testes. Preserve a autorização por perfil e mantenha credenciais, documentos, bancos locais e cópias de produção fora do Git.

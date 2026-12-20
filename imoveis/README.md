@@ -1,30 +1,23 @@
-# Gestão Casa
+# Kasa 360
 
-Aplicação familiar para gestão de imóveis, patrimônio, receitas, despesas,
-manutenções, documentos, obrigações fiscais e contratos.
+Código da versão 38 de 18/12/2026, preparado para distribuição pública com cadastro fictício e sem recuperação de valores pessoais. O código de origem no Sites é f9a2252035d53645aac5e63dd82b6f1eada431b3.
 
-## Estrutura
-
-- `app/`: autenticação e APIs do Site.
-- `public/gestao/`: interface principal preservada da versão original.
-- `db/` e `drizzle/`: pessoas autorizadas e estado compartilhado.
-- D1: dados compartilhados entre usuários.
-- R2: PDFs e imagens dos imóveis.
-- armazenamento local: contingência para uso sem conexão.
+O painel reúne imóveis, documentos, contratos, movimentações, finanças, investimentos e criptomoedas. A área de criptomoedas exige administrador ativo e aceita apenas endereços públicos.
 
 ## Desenvolvimento
 
-```powershell
+Na pasta imoveis, use Node.js 22.13 ou superior e npm.
+
+```sh
+npm ci
+node --import tsx --test lib/*.test.ts
+npx tsc --noEmit
+npm run build
 npm run dev
 ```
 
-A versão local simula o login do Site. A publicação usa o login gerenciado pelo
-ChatGPT/Sites e não armazena senhas na aplicação.
+## Ambiente
 
-## Cópia no GitHub
+Configure autenticação do ChatGPT e recursos isolados de desenvolvimento. Use o binding DB para Cloudflare D1 e BUCKET para R2. Consulte drizzle/ para o esquema inicial de um banco vazio. O identificador do projeto foi omitido de .openai/hosting.json. Configure-o no ambiente de destino antes de publicar.
 
-O código desta pasta foi exportado do projeto Gestão Casa no Sites. Os dados
-exibidos no exemplo foram anonimizados para publicação neste repositório público.
-Os registros reais, imagens enviadas, documentos e usuários ficam no armazenamento
-do Site e não fazem parte deste repositório. Alterações aqui não são publicadas
-automaticamente no Sites.
+Os dados reais ficam fora do Git. O histórico de investimentos, documentos e endereços não acompanha o código. O repositório e a publicação no Sites são independentes.

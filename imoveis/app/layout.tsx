@@ -2,11 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Gestão Casa",
-  description: "Gestão familiar de imóveis, documentos e patrimônio.",
-  other: {
-    "codex-preview": "development",
-  },
+  title: "Kasa 360",
+  description: "Imóveis, investimentos e criptomoedas da família.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
